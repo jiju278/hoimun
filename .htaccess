@@ -1,0 +1,9 @@
+RewriteEngine On
+
+RewriteCond %{SERVER_PORT} =80 [OR]
+RewriteCond %{HTTP_HOST} !^www\.hoimun-wingtsun\.fr$ [NC]
+RewriteRule ^(.*)$ https://www.hoimun-wingtsun.fr/$1 [R=301,L]
+
+# /index.html -> /
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?]
+RewriteRule ^index\.html$ https://www.hoimun-wingtsun.fr/ [R=301,L]

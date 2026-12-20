@@ -6,115 +6,192 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Venez apprendre le Kung-fu à l'association Hoimun Wingtsun à Strasbourg. Il s'agit d'un art martial chinois évolutif ancré dans la tradition qui permet de se défendre face à toutes les situations du quotidien."
-    />
-    <meta
-      name="keywords"
-      content="Kung-fu, Kung-fu Strasbourg, Wing chun Kung fu Strasbourg, Kung fu strasbourg, Wingtsun, arts martiaux, self-défense, Strasbourg, entraînement, cours, club, techniques de combat, maître d'arts martiaux, défense personnelle, Wingtsun Strasbourg, Arts martiaux Strasbourg, École de Kung-fu, Apprentissage du Wing chun, Entraînement en self-défense, Pratique du Wingtsun, Techniques de combat traditionnelles, Cours d'arts martiaux pour débutants, Enseignement personnalisé de Kung-fu, Stage intensif d'arts martiaux, Programme de défense personnelle, Perfectionnement des techniques de Kung-fu, Sécurité urbaine à Strasbourg, Évolution spirituelle par les arts martiaux, Maîtrise de soi à travers le Kung-fu, Pratique du Wing chun pour tous niveaux, Développement de la concentration et de la discipline, Techniques avancées de self-défense, Formation physique et mentale en arts martiaux, Rencontre avec des experts en Kung-fu, Découverte des arts martiaux chinois à Strasbourg"
+      content="Que signifie Hoimun Wingtsun, « le Wingtsun qui ouvre la porte » ? Le Chi Sao, l'idée martiale et la philosophie de ce kung-fu enseigné à Strasbourg."
     />
     <meta name="robots" content="index, follow" />
-    <title>Wingtsun - Hoimun Kung-fu Wingtsun - Strasbourg</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&family=Work+Sans:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
+    <title>Le Wingtsun : kung-fu et Chi Sao | Hoimun Strasbourg</title>
+    <link rel="canonical" href="https://www.hoimun-wingtsun.fr/wingtsun.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Hoimun Wingtsun" />
+    <meta property="og:title" content="Le Wingtsun : kung-fu et Chi Sao | Hoimun Strasbourg" />
+    <meta property="og:description" content="Que signifie Hoimun Wingtsun, « le Wingtsun qui ouvre la porte » ? Le Chi Sao, l'idée martiale et la philosophie de ce kung-fu enseigné à Strasbourg." />
+    <meta property="og:url" content="https://www.hoimun-wingtsun.fr/wingtsun.html" />
+    <meta property="og:image" content="https://www.hoimun-wingtsun.fr/img/wingtsun.jpg" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="680" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="fonts/alegreya.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/alegreya-sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/alegreya-sans-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/alegreya-sans-700.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="normalize.css" />
     <link rel="stylesheet" href="style.css" />
-		<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="shortcut icon" href="/favicon.ico" />
-		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-		<link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#ffffff" />
+    <script>
+      (function (classes) {
+        classes.add('js');
+        // Arrivée depuis une autre page du site : voir « Changement de page » dans style.css.
+        if (document.referrer.indexOf(location.origin + '/') !== 0) return;
+        classes.add('from-site');
+        if (!window.CSSViewTransitionRule) classes.add('no-page-transition');
+      })(document.documentElement.classList);
+    </script>
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <header class="fixed">
-      <div class="navbar">
-        <input
-          type="checkbox"
-          name="navbar__toggle"
-          id="navbar__toggle"
-          class="navbar__toggle"
-        />
-        <nav class="navbar__menu">
-          <ul class="navbar__list">
-            <li class="navbar__item"><a href="index.html">Accueil</a></li>
-            <li class="navbar__item"><a href="wingtsun.html">Wingtsun</a></li>
-            <li class="navbar__item"><a href="contact.html">Contact</a></li>
-            <li class="navbar__item"><a href="sifu.html">Le Sifu</a></li>
-            <li class="navbar__item">
-              <a href="partners.html">Partenariats</a>
-            </li>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <!-- header:debut -->
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="/">
+          <img src="img/embleme-150.webp" alt="" width="150" height="145" />
+          Hoimun Wingtsun
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="menu-button__text">Menu</span>
+          <span class="menu-button__icon" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="menu" aria-label="Navigation principale">
+          <ul class="menu">
+            <li><a href="/">Accueil</a></li>
+            <li><a href="debuter.html">Débuter</a></li>
+            <li><a href="wingtsun.html" aria-current="page">Wingtsun</a></li>
+            <li><a href="sifu.html">Le Sifu</a></li>
+            <li><a href="partners.html">Partenariats</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </nav>
-        <label for="navbar__toggle" class="navbar__toggle-label">
-          <span class="navbar__toggle-icon"></span>
-        </label>
       </div>
     </header>
-    <div class="banner mt-height-navbar"></div>
+    <!-- header:fin -->
 
-    <main class="main">
-      <section class="content">
-        <h1 class="title">Wingtsun Kungfu</h1>
-        <p>
-          Littéralement le terme « Hoimun Wingtsun » signifie le
-          <span class="text-bold">Wingtsun qui ouvre la porte.</span>
+    <main id="contenu">
+      <div class="wrap page-head">
+        <h1>Wingtsun Kungfu</h1>
+        <p class="lead">
+          Littéralement le terme «&nbsp;Hoimun Wingtsun&nbsp;» signifie le
+          <strong>Wingtsun qui ouvre la porte.</strong> Derrière ce terme, il y a
+          plusieurs significations.
         </p>
-        <p>Derrière ce terme, il y a plusieurs significations :</p>
-        <p>
-          <span class="text-bold">L'idée martiale</span> derrière ce terme est
-          la suivante, une ancienne maxime disait, qu'essayer de combattre
-          contre un bon combattant de Wingtsun, c'est comme
-          <span class="text-bold">essayer d'enfoncer une porte ouverte</span>.
-          Grâce à un entraînement poussé en Chi Sao (« mains collantes »), le
-          bon combattant de Wingtsun, donne la sensation à l'adversaire de
-          tomber dans un trou, de frapper dans le vide ou d'enfoncer une porte
-          ouverte ; tout en trouvant des failles chez son adversaire pour lui
-          asséner de multiples coups.
-        </p>
+      </div>
+
+      <section class="section section--flush wrap split split--center split--photo-first">
+        <div class="prose">
+          <h2>L'idée martiale</h2>
+          <p>
+            Une ancienne maxime disait qu'essayer de combattre contre un bon
+            combattant de Wingtsun, c'est comme
+            <strong>essayer d'enfoncer une porte ouverte</strong>.
+          </p>
+          <p>
+            Grâce à un entraînement poussé en Chi Sao («&nbsp;mains
+            collantes&nbsp;»), le bon combattant de Wingtsun donne la sensation à
+            l'adversaire de tomber dans un trou, de frapper dans le vide ou
+            d'enfoncer une porte ouverte&nbsp;; tout en trouvant des failles chez
+            son adversaire pour lui asséner de multiples coups.
+          </p>
+        </div>
         <img
-          class="image image--center image--shadow image--radius"
-          src="img/wingtsun.jpg"
-          alt="Illustration Wingtsun"
+          class="photo"
+          src="img/wingtsun-1024.webp" srcset="img/wingtsun-480.webp 480w, img/wingtsun-800.webp 800w, img/wingtsun-1024.webp 1024w" sizes="(min-width: 54em) 35rem, calc(100vw - 2.5rem)"
+          alt="Deux pratiquants en exercice de Chi Sao, la cathédrale de Strasbourg en arrière-plan"
+          width="1024"
+          height="680"
         />
-        <p>
-          Il y a également
-          <span class="text-bold">une idée plus philosophique</span> derrière ce
-          terme « Hoimun Wingtsun », qui correspond très bien à l'essence même
-          du style Wingtsun. Dans cette association, nous gardons
-          <span class="text-bold"
-            >la porte ouverte aux nouvelles idées afin de pouvoir évoluer,
-            progresser et s'adapter aux changements.</span
-          >
-        </p>
-        <p>
-          Le Wingtsun n'a cessé d'évoluer depuis sa création. D'ailleurs il est
-          né à partir de plusieurs styles, il a intégré de nouveaux concepts, de
-          nouvelles armes. Pour les initiés, il suffit de repenser à
-          l'intégration du bâton long dans le Wingtsun, qui est le fruit d'un
-          échange, d'une évolution.
-        </p>
-        <p>
-          Traditionnellement, le Wingtsun n'a cessé d'évoluer, de progresser, de
-          s'adapter aux nouvelles générations tout en conservant l'âme même du
-          style, le Chi Sao.
-        </p>
-        <p>
-          De ce fait, la volonté de cette association est de transmettre le
-          style Wingtsun comme
-          <span class="text-bold"
-            >étant un art martial chinois évolutif ancré dans la tradition
+      </section>
+
+      <section class="section band">
+        <div class="wrap split split--center">
+          <div class="prose">
+            <h2>L'idée philosophique</h2>
+            <p>
+              Il y a également une idée plus philosophique derrière ce terme
+              «&nbsp;Hoimun Wingtsun&nbsp;», qui correspond très bien à l'essence
+              même du style Wingtsun.
+            </p>
+            <p>
+              Dans cette association, nous gardons
+              <strong>la porte ouverte aux nouvelles idées afin de pouvoir évoluer,
+              progresser et s'adapter aux changements.</strong>
+            </p>
+          </div>
+          <img class="photo" src="img/home-1024.webp" srcset="img/home-480.webp 480w, img/home-800.webp 800w, img/home-1024.webp 1024w" sizes="(min-width: 54em) 35rem, calc(100vw - 2.5rem)" alt="Échange entre pratiquants pendant un entraînement" width="1024" height="726" loading="lazy" />
+        </div>
+      </section>
+
+      <section class="section wrap split split--center">
+        <div class="prose">
+          <h2>Un style qui évolue</h2>
+          <p>
+            Le Wingtsun n'a cessé d'évoluer depuis sa création. D'ailleurs il est
+            né à partir de plusieurs styles, il a intégré de nouveaux concepts, de
+            nouvelles armes. Pour les initiés, il suffit de repenser à
+            l'intégration du bâton long dans le Wingtsun, qui est le fruit d'un
+            échange, d'une évolution.
+          </p>
+          <p>
+            Traditionnellement, le Wingtsun n'a cessé d'évoluer, de progresser, de
+            s'adapter aux nouvelles générations tout en conservant l'âme même du
+            style, le Chi Sao.
+          </p>
+          <p>
+            De ce fait, la volonté de cette association est de transmettre le style
+            Wingtsun comme
+            <strong>étant un art martial chinois évolutif ancré dans la tradition
             permettant d'apprendre à se défendre face à toutes les situations du
-            quotidien.</span
-          >
-        </p>
+            quotidien.</strong>
+          </p>
+          <div class="actions">
+            <a class="button" href="contact.html">Réserver un cours d'essai gratuit</a>
+          </div>
+        </div>
+        <img class="ink-art" src="img/encre-singe.webp" alt="Singe au bâton long, dessin à l'encre" width="551" height="476" loading="lazy" />
+      </section>
+
+      <section class="section section--flush wrap">
+        <div class="prose">
+          <h2>Wing Chun ou Wingtsun&nbsp;?</h2>
+          <p>
+            Wing Chun, Wing Tsun et Wingtsun sont des transcriptions différentes du
+            même nom chinois, celui d'un même art martial. L'orthographe Wingtsun est
+            surtout associée à la lignée de Leung Ting, dans laquelle
+            <a href="sifu.html">Sifu Arnaud Martin</a> a obtenu son 4ème degré technicien.
+          </p>
+          <p><a href="debuter.html">Débuter le Wingtsun à Strasbourg</a></p>
+        </div>
       </section>
     </main>
 
-    <footer class="footer">
-      <p class="footer__name">© 2024 Hoimun Wingtsun</p>
+    <!-- footer:debut -->
+    <footer class="site-footer">
+      <div class="wrap">
+        <img class="site-footer__skyline" src="img/skyline-strasbourg.webp" alt="" width="400" height="134" loading="lazy" />
+      </div>
+      <div class="site-footer__ground">
+        <div class="wrap site-footer__inner">
+          <div>
+            <p class="site-footer__name">Hoimun Wingtsun</p>
+            <p>École d'arts martiaux à Strasbourg</p>
+          </div>
+          <address>
+            Salle de réunion de l'ASCPA<br />
+            20 rue de la plaine des bouchers<br />
+            67100 Strasbourg
+          </address>
+          <ul class="site-footer__links">
+            <li><a href="tel:0671046584">06.71.04.65.84</a></li>
+            <li><a href="contact.html">Nous écrire</a></li>
+            <li><a href="https://www.facebook.com/people/Association-Hoimun-Wingtsun/100031795585712/">Facebook</a></li>
+          </ul>
+          <p class="site-footer__legal">© 2026 Hoimun Wingtsun · <a href="mentions-legales.html">Mentions légales et confidentialité</a></p>
+        </div>
+      </div>
     </footer>
+    <!-- footer:fin -->
   </body>
 </html>
