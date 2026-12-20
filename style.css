@@ -335,7 +335,7 @@ textarea {
   border-radius: 4px;
 }
 
-button {
+.contact-submit-button {
   background-color: #a5402d;
   color: #fff;
   padding: 10px 15px;
@@ -344,7 +344,7 @@ button {
   cursor: pointer;
 }
 
-button:hover {
+.contact-submit-button:hover {
   background-color: var(--color-secondary-500);
 }
 
@@ -353,9 +353,7 @@ button:hover {
   font-weight: bold;
 }
 
-.contact-form .remarque {
-  display: none;
-}
+
 /* Media queries for desktop screen */
 @media screen and (min-width: 40em) {
   .banner {
